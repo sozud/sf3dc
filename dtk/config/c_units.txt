@@ -1,0 +1,2 @@
+# <unit> <source, relative to the repository root>
+SLOWF ps2/src/anniversary/sf33rd/Source/Game/SLOWF.c

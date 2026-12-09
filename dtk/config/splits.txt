@@ -1,0 +1,2042 @@
+Sections:
+	.stub       type:code align:2
+	.blob       type:data align:1
+	.text       type:code align:2
+	.rodata     type:rodata align:1
+	.data       type:data align:1
+	.lib        type:code align:2
+	.bss        type:bss align:1
+
+sdk_libsg_sd_sd_memblk_create_.c:
+	.lib        start:0x8CD52048 end:0x8CD5210C align:2
+
+sdk_libsg_sd_sd_memblk_destroy_.c:
+	.lib        start:0x8CD5210C end:0x8CD521F4 align:2
+
+sdk_libsg_sd_sd_memblk_set_prm_.c:
+	.lib        start:0x8CD521F4 end:0x8CD52294 align:2
+
+sdk_libsg_sd_sd_memblk_set_transfer_mode_.c:
+	.lib        start:0x8CD52294 end:0x8CD52300 align:2
+
+sdk_libsg_sd_sd_snd_set_pan_mode_.c:
+	.lib        start:0x8CD52300 end:0x8CD5237C align:2
+
+sdk_libsg_sd_sd_bank_download_.c:
+	.lib        start:0x8CD5237C end:0x8CD523E8 align:2
+
+sdk_libsg_sd_sd_multi_unit_download_.c:
+	.lib        start:0x8CD523E8 end:0x8CD52508 align:2
+
+sdk_libsg_sd_sd_snd_mem_get_bank_stat_.c:
+	.lib        start:0x8CD52508 end:0x8CD52680 align:2
+
+sdk_libsg_sd_sd_midi_close_port_.c:
+	.lib        start:0x8CD52680 end:0x8CD526F8 align:2
+
+sdk_libsg_sd_sd_midi_get_stat_.c:
+	.lib        start:0x8CD526F8 end:0x8CD527E8 align:2
+
+sdk_libsg_sd_sd_midi_open_port_.c:
+	.lib        start:0x8CD527E8 end:0x8CD52838 align:2
+
+sdk_libsg_sd_sd_midi_set_drct_lev_.c:
+	.lib        start:0x8CD5299C end:0x8CD52A10 align:2
+
+sdk_libsg_sd_sd_midi_set_fx_lev_.c:
+	.lib        start:0x8CD52A10 end:0x8CD52AA4 align:2
+
+sdk_libsg_sd_sd_midi_set_speed_.c:
+	.lib        start:0x8CD52C0C end:0x8CD52CD0 align:2
+
+sdk_libsg_sd_sd_shot_close_port_.c:
+	.lib        start:0x8CD52E4C end:0x8CD52EC4 align:2
+
+sdk_libsg_sd_sd_shot_get_stat_.c:
+	.lib        start:0x8CD52EC4 end:0x8CD52FAC align:2
+
+sdk_libsg_sd_sd_shot_open_port_.c:
+	.lib        start:0x8CD52FAC end:0x8CD53028 align:2
+
+sdk_libsg_sd_sd_shot_set_fx_ch_.c:
+	.lib        start:0x8CD53184 end:0x8CD5321C align:2
+
+sdk_libsg_sd_sd_drv_get_execute_counter_.c:
+	.lib        start:0x8CD53574 end:0x8CD535E8 align:2
+
+sdk_libsg_sd_sd_drv_get_ver_.c:
+	.lib        start:0x8CD535E8 end:0x8CD53638 align:2
+
+sdk_libsg_sd_sd_drv_init_.c:
+	.lib        start:0x8CD53638 end:0x8CD5377C align:2
+
+sdk_libsg_sd_sd_lib_init_.c:
+	.lib        start:0x8CD537B0 end:0x8CD5385C align:2
+
+sdk_libsg_sd_sd_sys_finish_.c:
+	.lib        start:0x8CD5385C end:0x8CD5392C align:2
+
+sdk_libsg_sd_sd_sys_server_.c:
+	.lib        start:0x8CD5392C end:0x8CD53992 align:2
+
+sdk_libcri_adxs_adx_inis.c:
+	.lib        start:0x8CD53992 end:0x8CD53B50 align:2
+
+sdk_libcri_adxs_adx_tlk.c:
+	.lib        start:0x8CD53B50 end:0x8CD5483A align:2
+
+sdk_libshinobi_ov_main_.c:
+	.lib        start:0x8CD54ADE end:0x8CD54DEC align:2
+
+sdk_libshinobi_gdfs_.c:
+	.lib        start:0x8CD54DEC end:0x8CD56120 align:2
+
+sdk_libshinobi_gdfshn_.c:
+	.lib        start:0x8CD56120 end:0x8CD56A48 align:2
+
+sdk_libshinobi_njpad_.c:
+	.lib        start:0x8CD56CA4 end:0x8CD56E64 align:2
+
+sdk_libshinobi_pd_kbd_.c:
+	.lib        start:0x8CD56E64 end:0x8CD5703C align:2
+
+sdk_libshinobi_pdmain_.c:
+	.lib        start:0x8CD5703C end:0x8CD57714 align:2
+
+sdk_libshinobi_syCache_.c:
+	.lib        start:0x8CD57714 end:0x8CD58088 align:2
+
+sdk_libshinobi_syMalloc_.c:
+	.lib        start:0x8CD580CE end:0x8CD58156 align:2
+
+sdk_libshinobi_sg_syRtc.c:
+	.lib        start:0x8CD584BC end:0x8CD58AB8 align:2
+
+sdk_libshinobi_syhw_.c:
+	.lib        start:0x8CD58AB8 end:0x8CD58BD4 align:2
+
+sdk_libshinobi_lcdvms_.c:
+	.lib        start:0x8CD58C40 end:0x8CD58DA0 align:2
+
+sdk_libshinobi_sg_syBrd.c:
+	.lib        start:0x8CD58DA0 end:0x8CD58E30 align:2
+
+sdk_libshinobi_vmsapi_.c:
+	.lib        start:0x8CD58E30 end:0x8CD59A84 align:2
+
+sdk_libshinobi_vmsutil_.c:
+	.lib        start:0x8CD59A84 end:0x8CD5A270 align:2
+
+sdk_libshinobi_sg_sycf_.c:
+	.lib        start:0x8CD5A2CC end:0x8CD5A514 align:2
+
+sdk_libshinobi_sg_sybt_.c:
+	.lib        start:0x8CD5A514 end:0x8CD5A574 align:2
+
+sdk_libshinobi_pdvibmx_.c:
+	.lib        start:0x8CD5A574 end:0x8CD5A648 align:2
+
+sdk_libninja_njSystem_.c:
+	.lib        start:0x8CD5A648 end:0x8CD5C1C0 align:2
+
+sdk_libninja_njLoadTextureNum_.c:
+	.lib        start:0x8CD5C1C0 end:0x8CD5C258 align:2
+
+sdk_libninja_njReLoadTextureNumG_.c:
+	.lib        start:0x8CD5C470 end:0x8CD5C4F4 align:2
+
+sdk_libninja_njReLoadTexturePart_.c:
+	.lib        start:0x8CD5C4F4 end:0x8CD5C61C align:2
+
+sdk_libninja_njReleaseCacheTextureAll_.c:
+	.lib        start:0x8CD5C61C end:0x8CD5C6C8 align:2
+
+sdk_libninja_njReleaseTextureAll_.c:
+	.lib        start:0x8CD5C6C8 end:0x8CD5C7F8 align:2
+
+sdk_libninja_njReleaseTextureNumG_.c:
+	.lib        start:0x8CD5C7F8 end:0x8CD5C868 align:2
+
+sdk_libninja_njReleaseTextureNum_.c:
+	.lib        start:0x8CD5C868 end:0x8CD5CA0C align:2
+
+sdk_libninja_njReleaseTexture_.c:
+	.lib        start:0x8CD5CA0C end:0x8CD5CA64 align:2
+
+sdk_libninja_njTexLow_.c:
+	.lib        start:0x8CD5CA84 end:0x8CD5CC6E align:2
+
+sdk_libninja_njCalcPoints_.c:
+	.lib        start:0x8CD5CEF4 end:0x8CD5CFD0 align:2
+
+sdk_libninja_njInitMatrix_.c:
+	.lib        start:0x8CD5CFD0 end:0x8CD5D07C align:2
+
+sdk_libninja_njRotateZ_.c:
+	.lib        start:0x8CD5D07C end:0x8CD5D31C align:2
+
+sdk_libninja_njDrawPolygon2D_.c:
+	.lib        start:0x8CD5DCBC end:0x8CD5DDFC align:2
+
+sdk_libninja_njSprite_.c:
+	.lib        start:0x8CD5DFA8 end:0x8CD5EB4C align:2
+
+sdk_libninja_njInitView_.c:
+	.lib        start:0x8CD5EB4C end:0x8CD5EBB8 align:2
+
+sdk_libninja_njSetView_.c:
+	.lib        start:0x8CD5EBE0 end:0x8CD5ED70 align:2
+
+sdk_libninja_njDebug_.c:
+	.lib        start:0x8CD5ED70 end:0x8CD5F840 align:2
+
+sdk_libsg_sd_sd_arm7_reset_keep_.c:
+	.lib        start:0x8CD5F840 end:0x8CD5F8B0 align:2
+
+sdk_libsg_sd_sd_arm7_reset_rel_.c:
+	.lib        start:0x8CD5F8B0 end:0x8CD5F928 align:2
+
+sdk_libsg_sd_sd_host_cmd_server_.c:
+	.lib        start:0x8CD5F928 end:0x8CD5F984 align:2
+
+sdk_libsg_sd_sd_host_cmd_set_.c:
+	.lib        start:0x8CD5F984 end:0x8CD5FA4C align:2
+
+sdk_libsg_sd_sd_memblk_check_.c:
+	.lib        start:0x8CD5FA4C end:0x8CD5FABC align:2
+
+sdk_libsg_sd_sd_memblk_execute_callback_.c:
+	.lib        start:0x8CD5FABC end:0x8CD5FB08 align:2
+
+sdk_libsg_sd_sd_memblk_get_stat_.c:
+	.lib        start:0x8CD5FB08 end:0x8CD5FB80 align:2
+
+sdk_libsg_sd_sd_memblk_server_.c:
+	.lib        start:0x8CD5FB80 end:0x8CD5FBF8 align:2
+
+sdk_libsg_sd_sd_memblk_transfer_.c:
+	.lib        start:0x8CD5FD70 end:0x8CD5FEEC align:2
+
+sdk_libsg_sd_sd_snd_mem_allocate_bank_.c:
+	.lib        start:0x8CD5FEEC end:0x8CD60088 align:2
+
+sdk_libsg_sd_sd_module_open_port_.c:
+	.lib        start:0x8CD6014C end:0x8CD60274 align:2
+
+sdk_libsg_sd_sd_drv_midi_set_speed_.c:
+	.lib        start:0x8CD60370 end:0x8CD603F8 align:2
+
+sdk_libsg_sd_sd_midi_get_cur_adr_.c:
+	.lib        start:0x8CD60470 end:0x8CD604F0 align:2
+
+sdk_libsg_sd_sd_midi_get_err_.c:
+	.lib        start:0x8CD60574 end:0x8CD60620 align:2
+
+sdk_libsg_sd_sd_midi_get_total_beat_time_.c:
+	.lib        start:0x8CD60920 end:0x8CD60990 align:2
+
+sdk_libsg_sd_sd_midi_reset_prm_.c:
+	.lib        start:0x8CD60A14 end:0x8CD60A8C align:2
+
+sdk_libsg_sd_sd_shot_get_cur_adr_.c:
+	.lib        start:0x8CD60C00 end:0x8CD60C54 align:2
+
+sdk_libsg_sd_sd_shot_get_err_.c:
+	.lib        start:0x8CD60CDC end:0x8CD60D88 align:2
+
+sdk_libsg_sd_sd_shot_get_pitch_.c:
+	.lib        start:0x8CD60F84 end:0x8CD61010 align:2
+
+sdk_libsg_sd_sd_shot_get_total_smp_frame_.c:
+	.lib        start:0x8CD61010 end:0x8CD61088 align:2
+
+sdk_libsg_sd_sd_shot_get_vol_.c:
+	.lib        start:0x8CD61088 end:0x8CD61100 align:2
+
+sdk_libsg_sd_sd_shot_reset_prm_.c:
+	.lib        start:0x8CD61100 end:0x8CD61164 align:2
+
+sdk_libsg_sd_sd_drv_finish_.c:
+	.lib        start:0x8CD61164 end:0x8CD612FC align:2
+
+sdk_libsg_sd_sd_drv_get_info_.c:
+	.lib        start:0x8CD612FC end:0x8CD61400 align:2
+
+sdk_libsg_sd_sd_sys_vsync_server_.c:
+	.lib        start:0x8CD61430 end:0x8CD614B4 align:2
+
+sdk_libsg_sd_sd_sys_wrk_init_.c:
+	.lib        start:0x8CD614B4 end:0x8CD615C4 align:2
+
+sdk_libsg_sd_sd_util_calculation_fade_.c:
+	.lib        start:0x8CD615C4 end:0x8CD6170E align:2
+
+sdk_libcri_adxs_adx_crs.c:
+	.lib        start:0x8CD61960 end:0x8CD619B8 align:2
+
+sdk_libcri_adxs_adx_dcd.c:
+	.lib        start:0x8CD619B8 end:0x8CD61DC0 align:2
+
+sdk_libcri_adxs_adx_rnas.c:
+	.lib        start:0x8CD61E66 end:0x8CD61F78 align:2
+
+sdk_libcri_adxs_adx_sjd.c:
+	.lib        start:0x8CD61F78 end:0x8CD626F8 align:2
+
+sdk_libcri_adxs_adx_stms.c:
+	.lib        start:0x8CD626F8 end:0x8CD62D08 align:2
+
+sdk_libcri_adxs_adx_tsvr.c:
+	.lib        start:0x8CD62D08 end:0x8CD637F8 align:2
+
+sdk_libcri_adxs_adx_fini.c:
+	.lib        start:0x8CD637F8 end:0x8CD63F60 align:2
+
+sdk_libsofdecfx_adx_fs.c:
+	.lib        start:0x8CD642E4 end:0x8CD64516 align:2
+
+sdk_libcri_adxs_lsc.c:
+	.lib        start:0x8CD64634 end:0x8CD64BF8 align:2
+
+sdk_libcri_adxs_lsc_ini.c:
+	.lib        start:0x8CD64C00 end:0x8CD64CD0 align:2
+
+sdk_libsg_mw_mw_rna.c:
+	.lib        start:0x8CD64CD4 end:0x8CD66444 align:2
+
+sdk_libsg_mw_sj_mem.c:
+	.lib        start:0x8CD6645C end:0x8CD66758 align:2
+
+sdk_libsg_mw_sj_rbf.c:
+	.lib        start:0x8CD66770 end:0x8CD66BB2 align:2
+
+sdk_libsg_mw_sj_uni.c:
+	.lib        start:0x8CD66BDC end:0x8CD67094 align:2
+
+sdk_libsg_mw_sj_utl.c:
+	.lib        start:0x8CD67094 end:0x8CD67130 align:2
+
+sdk_libmodem_dteapi.c:
+	.lib        start:0x8CD67130 end:0x8CD676F4 align:2
+
+sdk_libshinobi_gdDec_.c:
+	.lib        start:0x8CD677AC end:0x8CD678CC align:2
+
+sdk_libshinobi_gdfsdir_.c:
+	.lib        start:0x8CD67C40 end:0x8CD6817C align:2
+
+sdk_libshinobi_syChain_.c:
+	.lib        start:0x8CD6817C end:0x8CD68660 align:2
+
+sdk_libshinobi_sySq_.c:
+	.lib        start:0x8CD68838 end:0x8CD689A4 align:2
+
+sdk_libshinobi_sy_g2_dma_close_.c:
+	.lib        start:0x8CD689A4 end:0x8CD689E8 align:2
+
+sdk_libshinobi_sy_g2_read_.c:
+	.lib        start:0x8CD689E8 end:0x8CD68B30 align:2
+
+sdk_libshinobi_sy_g2_sys_init_.c:
+	.lib        start:0x8CD68B30 end:0x8CD68D38 align:2
+
+sdk_libshinobi_sy_g2_write_.c:
+	.lib        start:0x8CD68D38 end:0x8CD68EDC align:2
+
+sdk_libshinobi_sh4tmr_.c:
+	.lib        start:0x8CD68EDC end:0x8CD69288 align:2
+
+sdk_libshinobi_kdapi_.c:
+	.lib        start:0x8CD69294 end:0x8CD6A6E0 align:2
+
+sdk_libshinobi_lcdasm_.c:
+	.lib        start:0x8CD6A6E0 end:0x8CD6A790 align:2
+
+sdk_libshinobi_vms_rw_.c:
+	.lib        start:0x8CD6A968 end:0x8CD6AA4C align:2
+
+sdk_libshinobi_vmscmd_.c:
+	.lib        start:0x8CD6AA4C end:0x8CD6B068 align:2
+
+sdk_libshinobi_gdc_lib_.c:
+	.lib        start:0x8CD6F048 end:0x8CD6F124 align:2
+
+sdk_libshinobi_fm_.c:
+	.lib        start:0x8CD6F5B8 end:0x8CD6F8C0 align:2
+
+sdk_libshinobi_sybtcfg_.c:
+	.lib        start:0x8CD6F8C0 end:0x8CD6F9BC align:2
+
+sdk_libshinobi_pdvib_.c:
+	.lib        start:0x8CD6F9BC end:0x8CD6FED4 align:2
+
+sdk_libninja_njkm_.c:
+	.lib        start:0x8CD6FF04 end:0x8CD710E0 align:2
+
+sdk_libninja_njCreateTextureSurface_.c:
+	.lib        start:0x8CD710E0 end:0x8CD71168 align:2
+
+sdk_libninja_njLoadTextureLN_.c:
+	.lib        start:0x8CD7122C end:0x8CD72730 align:2
+
+sdk_libninja_njReLoadTextureNum_.c:
+	.lib        start:0x8CD72730 end:0x8CD72AA8 align:2
+
+sdk_libninja_njSetTextureParam_.c:
+	.lib        start:0x8CD72AA8 end:0x8CD72BEC align:2
+
+sdk_libninja_njTexFile_.c:
+	.lib        start:0x8CD72BEC end:0x8CD73178 align:2
+
+sdk_libninja_njTexList_.c:
+	.lib        start:0x8CD73178 end:0x8CD735AC align:2
+
+sdk_libninja_njTexLoadLow_.c:
+	.lib        start:0x8CD735AC end:0x8CD737D0 align:2
+
+sdk_libninja_njTexinner_.c:
+	.lib        start:0x8CD73870 end:0x8CD73A38 align:2
+
+sdk_libninja_njClearMatrix_.c:
+	.lib        start:0x8CD73A38 end:0x8CD73AF0 align:2
+
+sdk_libninja_njLightSystemInit_.c:
+	.lib        start:0x8CD73AF0 end:0x8CD73B84 align:2
+
+sdk_libninja_internal_kamui_lib_.c:
+	.lib        start:0x8CD73B84 end:0x8CD74020 align:2
+
+sdk_libninja_kmcalbac_kamui_lib_.c:
+	.lib        start:0x8CD74020 end:0x8CD74620 align:2
+
+sdk_libninja_kmdevice_kamui_lib_.c:
+	.lib        start:0x8CD7467C end:0x8CD74E9A align:2
+
+sdk_libninja_kmsrvice_kamui_lib_.c:
+	.lib        start:0x8CD755AC end:0x8CD75A00 align:2
+
+sdk_libninja_kmsurfac_kamui_lib_.c:
+	.lib        start:0x8CD75A00 end:0x8CD773EC align:2
+
+sdk_libninja_kmvertex_kamui_lib_.c:
+	.lib        start:0x8CD78860 end:0x8CD79E4E align:2
+
+sdk_libninja_kmvtxbuf_kamui_lib_.c:
+	.lib        start:0x8CD79E4E end:0x8CD7B80A align:2
+
+sdk_libsg_sd_sd_host_cmd_2nd_buf_init_.c:
+	.lib        start:0x8CD7B960 end:0x8CD7BA0C align:2
+
+sdk_libsg_sd_sd_host_cmd_2nd_buf_send_.c:
+	.lib        start:0x8CD7BA0C end:0x8CD7BB1C align:2
+
+sdk_libsg_sd_sd_host_cmd_prim_buf_init_.c:
+	.lib        start:0x8CD7BB1C end:0x8CD7BBD0 align:2
+
+sdk_libsg_sd_sd_memblk_cpu_transfer_.c:
+	.lib        start:0x8CD7BBD0 end:0x8CD7BC74 align:2
+
+sdk_libsg_sd_sd_memblk_dma_transfer_.c:
+	.lib        start:0x8CD7BC74 end:0x8CD7BE14 align:2
+
+sdk_libsg_sd_sd_memblk_init_.c:
+	.lib        start:0x8CD7BE14 end:0x8CD7BF18 align:2
+
+sdk_libsg_sd_sd_memblk_queue_get_push_num_.c:
+	.lib        start:0x8CD7BF18 end:0x8CD7BF58 align:2
+
+sdk_libsg_sd_sd_memblk_queue_init_.c:
+	.lib        start:0x8CD7BF58 end:0x8CD7C048 align:2
+
+sdk_libsg_sd_sd_memblk_queue_pop_.c:
+	.lib        start:0x8CD7C048 end:0x8CD7C12C align:2
+
+sdk_libsg_sd_sd_memblk_queue_push_.c:
+	.lib        start:0x8CD7C12C end:0x8CD7C1FC align:2
+
+sdk_libsg_sd_sd_snd_clear_fx_prg_.c:
+	.lib        start:0x8CD7C2CC end:0x8CD7C31C align:2
+
+sdk_libsg_sd_sd_snd_stop_all_.c:
+	.lib        start:0x8CD7C31C end:0x8CD7C3CC align:2
+
+sdk_libsg_sd_sd_snd_mem_read_uint16_.c:
+	.lib        start:0x8CD7C458 end:0x8CD7C4A0 align:2
+
+sdk_libsg_sd_sd_module_check_port_.c:
+	.lib        start:0x8CD7C534 end:0x8CD7C57C align:2
+
+sdk_libsg_sd_sd_module_ref_init_.c:
+	.lib        start:0x8CD7C57C end:0x8CD7C744 align:2
+
+sdk_libsg_sd_sd_midi_server_.c:
+	.lib        start:0x8CD7C7B8 end:0x8CD7C9D4 align:2
+
+sdk_libsg_sd_sd_pstm_server_.c:
+	.lib        start:0x8CD7C9D4 end:0x8CD7CD0C align:2
+
+sdk_libsg_sd_sd_shot_server_.c:
+	.lib        start:0x8CD7CD80 end:0x8CD7CF2C align:2
+
+sdk_libsg_sd_sd_drv_check_execute_.c:
+	.lib        start:0x8CD7CF2C end:0x8CD7CFB4 align:2
+
+sdk_libsg_sd_sd_sys_set_err_callback_.c:
+	.lib        start:0x8CD7CFE0 end:0x8CD7D020 align:2
+
+sdk_libsg_sd_sd_sys_set_slot_max_.c:
+	.lib        start:0x8CD7D020 end:0x8CD7D0E0 align:2
+
+sdk_libcri_adxs_adx_bsc.c:
+	.lib        start:0x8CD7D0E0 end:0x8CD7D8E4 align:2
+
+sdk_libcri_adxs_adx_fcch.c:
+	.lib        start:0x8CD7D8E4 end:0x8CD7DBF0 align:2
+
+sdk_libcri_adxs_lsc_svr.c:
+	.lib        start:0x8CD7DCD8 end:0x8CD7E014 align:2
+
+sdk_libsg_mw_mw_sdsb.c:
+	.lib        start:0x8CD7E0C0 end:0x8CD7F0D8 align:2
+
+sdk_libmodem_tci_modm.c:
+	.lib        start:0x8CD7F0D8 end:0x8CD7FACC align:2
+
+sdk_libmodem_bl.c:
+	.lib        start:0x8CD7FACC end:0x8CD80D64 align:2
+
+sdk_libmodem_roc_k56.c:
+	.lib        start:0x8CD80D64 end:0x8CD86504 align:2
+
+sdk_libmodem_target.c:
+	.lib        start:0x8CD86524 end:0x8CD8690C align:2
+
+sdk_libmodem_osif.c:
+	.lib        start:0x8CD86924 end:0x8CD86A94 align:2
+
+sdk_libmodem_dspdb.c:
+	.lib        start:0x8CD86A94 end:0x8CD86AFC align:2
+
+sdk_libmodem_dte_vxd.c:
+	.lib        start:0x8CD86AFC end:0x8CD87AAA align:2
+
+sdk_libmodem_pacing.c:
+	.lib        start:0x8CD888A6 end:0x8CD88E54 align:2
+
+sdk_libmodem_cmi.c:
+	.lib        start:0x8CD88E54 end:0x8CD88F06 align:2
+
+sdk_libshinobi_syIntChkIsr_.c:
+	.lib        start:0x8CD88F14 end:0x8CD8900C align:2
+
+sdk_libshinobi_syIntIsr_.c:
+	.lib        start:0x8CD8900C end:0x8CD893F0 align:2
+
+sdk_libshinobi_syMmu_.c:
+	.lib        start:0x8CD893F0 end:0x8CD894F8 align:2
+
+sdk_libshinobi_sy_g2_dma_end_interrupt_handler_.c:
+	.lib        start:0x8CD89534 end:0x8CD895C0 align:2
+
+sdk_libshinobi_sy_g2_dma_is_busy_.c:
+	.lib        start:0x8CD895C0 end:0x8CD89610 align:2
+
+sdk_libshinobi_sy_g2_dma_reset_.c:
+	.lib        start:0x8CD89610 end:0x8CD89708 align:2
+
+sdk_libshinobi_sy_g2_dma_set_protect_.c:
+	.lib        start:0x8CD8974C end:0x8CD897B0 align:2
+
+sdk_libshinobi_mpapi_.c:
+	.lib        start:0x8CD89830 end:0x8CD8A1D8 align:2
+
+sdk_libshinobi_mpdrv_.c:
+	.lib        start:0x8CD8A1D8 end:0x8CD8B474 align:2
+
+sdk_libshinobi_vmsfib_.c:
+	.lib        start:0x8CD8B4A4 end:0x8CD8B510 align:2
+
+sdk_libshinobi_vmsio_.c:
+	.lib        start:0x8CD8B51C end:0x8CD8BAD0 align:2
+
+sdk_libninja_njCheckTextureFormat_.c:
+	.lib        start:0x8CD8BB88 end:0x8CD8C1F4 align:2
+
+sdk_libninja_njTexLoad_.c:
+	.lib        start:0x8CD8C1F4 end:0x8CD8C450 align:2
+
+sdk_libninja_njMultiMatrix_.c:
+	.lib        start:0x8CD8C450 end:0x8CD8C640 align:2
+
+sdk_libninja_bgplane_kamui_lib_.c:
+	.lib        start:0x8CD8C6EC end:0x8CD8E560 align:2
+
+sdk_libninja_dma_kamui_lib_.c:
+	.lib        start:0x8CD8E560 end:0x8CD8EB00 align:2
+
+sdk_libninja_fballoc_kamui_lib_.c:
+	.lib        start:0x8CD8EB00 end:0x8CD91140 align:2
+
+sdk_libninja_hwinit_kamui_lib_.c:
+	.lib        start:0x8CD91140 end:0x8CD91500 align:2
+
+sdk_libninja_inifile_kamui_lib_.c:
+	.lib        start:0x8CD91500 end:0x8CD91560 align:2
+
+sdk_libninja_interupt_kamui_lib_.c:
+	.lib        start:0x8CD91560 end:0x8CD92560 align:2
+
+sdk_libninja_kmasm_kamui_lib_.c:
+	.lib        start:0x8CD92594 end:0x8CD92600 align:2
+
+sdk_libninja_kmframe_kamui_lib_.c:
+	.lib        start:0x8CD92600 end:0x8CD929A0 align:2
+
+sdk_libninja_kmimem_kamui_lib_.c:
+	.lib        start:0x8CD929AE end:0x8CD92C20 align:2
+
+sdk_libninja_tactrl_kamui_lib_.c:
+	.lib        start:0x8CD92D62 end:0x8CD93860 align:2
+
+sdk_libninja_video_kamui_lib_.c:
+	.lib        start:0x8CD93A00 end:0x8CD94A40 align:2
+
+sdk_libsg_sd_sd_host_cmd_prim_buf_flush_.c:
+	.lib        start:0x8CD94A48 end:0x8CD94B50 align:2
+
+sdk_libsg_sd_sd_host_cmd_prim_buf_set_.c:
+	.lib        start:0x8CD94B50 end:0x8CD94BCC align:2
+
+sdk_libsg_sd_sd_memblk_end_transfer_handller_.c:
+	.lib        start:0x8CD94BCC end:0x8CD94C94 align:2
+
+sdk_libsg_sd_sd_move_snd_mem_to_wrk_mem_.c:
+	.lib        start:0x8CD94CAC end:0x8CD94D20 align:2
+
+sdk_libsg_sd_sd_move_wrk_mem_to_snd_mem_.c:
+	.lib        start:0x8CD94D20 end:0x8CD94DC0 align:2
+
+sdk_libsg_sd_sd_pstm_stop_wrk_.c:
+	.lib        start:0x8CD94DC0 end:0x8CD94E6C align:2
+
+sdk_libsg_sd_sd_drv_pstm_set_pitch_.c:
+	.lib        start:0x8CD94F2C end:0x8CD95000 align:2
+
+sdk_libsg_sd_sd_pstm_get_flg_.c:
+	.lib        start:0x8CD950C0 end:0x8CD951F8 align:2
+
+sdk_libsg_sd_sd_pstm_on_mem_server_.c:
+	.lib        start:0x8CD951F8 end:0x8CD953D0 align:2
+
+sdk_libsg_sd_sd_pstm_set_base_prm_mw_.c:
+	.lib        start:0x8CD956A4 end:0x8CD95734 align:2
+
+sdk_libcri_adxs_adx_baif.c:
+	.lib        start:0x8CD95A16 end:0x8CD95E20 align:2
+
+sdk_libcri_adxs_adx_bau.c:
+	.lib        start:0x8CD96044 end:0x8CD96584 align:2
+
+sdk_libcri_adxs_adx_bsps.c:
+	.lib        start:0x8CD96584 end:0x8CD9684C align:2
+
+sdk_libcri_adxs_adx_bwav.c:
+	.lib        start:0x8CD9684C end:0x8CD96E8C align:2
+
+sdk_libcri_adxs_adx_xpnd.c:
+	.lib        start:0x8CD96E96 end:0x8CD970A8 align:2
+
+sdk_libsg_mw_mw_sdbuf.c:
+	.lib        start:0x8CD970A8 end:0x8CD970F6 align:2
+
+sdk_libmodem_atcom.c:
+	.lib        start:0x8CD9710C end:0x8CD9A684 align:2
+
+sdk_libmodem_messages.c:
+	.lib        start:0x8CD9A684 end:0x8CD9B0C0 align:2
+
+sdk_libmodem_util_mod.c:
+	.lib        start:0x8CD9B0C0 end:0x8CD9C6FC align:2
+
+sdk_libmodem_country.c:
+	.lib        start:0x8CD9C700 end:0x8CD9D060 align:2
+
+sdk_libmodem_roc_wa.c:
+	.lib        start:0x8CD9D0B8 end:0x8CD9EAE4 align:2
+
+sdk_libmodem_roc_cc.c:
+	.lib        start:0x8CD9EAE4 end:0x8CD9F120 align:2
+
+sdk_libmodem_RamDownl.c:
+	.lib        start:0x8CD9F120 end:0x8CD9F680 align:2
+
+sdk_libmodem_command.c:
+	.lib        start:0x8CD9F684 end:0x8CD9FE18 align:2
+
+sdk_libmodem_tci_ecdc.c:
+	.lib        start:0x8CD9FE18 end:0x8CDA011C align:2
+
+sdk_libmodem_ecdcutil.c:
+	.lib        start:0x8CDA011C end:0x8CDA05A0 align:2
+
+sdk_libmodem_scm_main.c:
+	.lib        start:0x8CDA05A0 end:0x8CDA0A30 align:2
+
+sdk_libmodem_countrydb.c:
+	.lib        start:0x8CDA0A30 end:0x8CDA0EA2 align:2
+
+sdk_libmodem_v25ter.c:
+	.lib        start:0x8CDA0EA2 end:0x8CDA2278 align:2
+
+sdk_libmodem_dce.c:
+	.lib        start:0x8CDA2278 end:0x8CDA30F0 align:2
+
+sdk_libmodem_vxd_int.c:
+	.lib        start:0x8CDA30F0 end:0x8CDA3938 align:2
+
+sdk_libmodem_int_vect.c:
+	.lib        start:0x8CDA3938 end:0x8CDA3AF8 align:2
+
+sdk_libshinobi_syIntChkDump_.c:
+	.lib        start:0x8CDA3AF8 end:0x8CDA3DBC align:2
+
+sdk_libshinobi_sy_g2_dma_open_.c:
+	.lib        start:0x8CDA3DD0 end:0x8CDA3EE8 align:2
+
+sdk_libshinobi_sy_g2_dma_set_prm_.c:
+	.lib        start:0x8CDA3F08 end:0x8CDA3FA0 align:2
+
+sdk_libshinobi_sy_g2_dma_suspend_.c:
+	.lib        start:0x8CDA3FA0 end:0x8CDA3FE8 align:2
+
+sdk_libshinobi_sy_g2_dma_trigger_.c:
+	.lib        start:0x8CDA3FE8 end:0x8CDA40C4 align:2
+
+sdk_libshinobi_rfiber_.c:
+	.lib        start:0x8CDA40EC end:0x8CDA44F4 align:2
+
+sdk_libninja_njTexpvr_.c:
+	.lib        start:0x8CDA44F4 end:0x8CDA4700 align:2
+
+sdk_libsg_sd_sd_snd_mem_write_sint8_.c:
+	.lib        start:0x8CDA4700 end:0x8CDA4750 align:2
+
+sdk_libsg_sd_sd_pstm_close_port_.c:
+	.lib        start:0x8CDA4750 end:0x8CDA4820 align:2
+
+sdk_libsg_sd_sd_pstm_is_trans_wave_data_.c:
+	.lib        start:0x8CDA4820 end:0x8CDA495C align:2
+
+sdk_libsg_sd_sd_pstm_play_.c:
+	.lib        start:0x8CDA4BF8 end:0x8CDA4E64 align:2
+
+sdk_libsg_sd_sd_pstm_reset_prm_.c:
+	.lib        start:0x8CDA4E64 end:0x8CDA4F38 align:2
+
+sdk_libsg_sd_sd_pstm_stop_.c:
+	.lib        start:0x8CDA4F38 end:0x8CDA4FEC align:2
+
+sdk_libsg_sd_sd_pstm_trans_wave_data_.c:
+	.lib        start:0x8CDA4FEC end:0x8CDA51F4 align:2
+
+sdk_libsg_sd_sd_pstm_get_cur_adr_.c:
+	.lib        start:0x8CDA51F4 end:0x8CDA5308 align:2
+
+sdk_libsg_sd_sd_pstm_set_base_prm_.c:
+	.lib        start:0x8CDA5308 end:0x8CDA541C align:2
+
+sdk_libsg_sd_sd_pstm_set_drct_lev_.c:
+	.lib        start:0x8CDA541C end:0x8CDA54F4 align:2
+
+sdk_libsg_sd_sd_pstm_set_fx_ch_.c:
+	.lib        start:0x8CDA54F4 end:0x8CDA55EC align:2
+
+sdk_libsg_sd_sd_pstm_set_pan_.c:
+	.lib        start:0x8CDA55EC end:0x8CDA5758 align:2
+
+sdk_libsg_sd_sd_pstm_set_pitch_.c:
+	.lib        start:0x8CDA5758 end:0x8CDA58C4 align:2
+
+sdk_libsg_sd_sd_pstm_set_use_slot_num_.c:
+	.lib        start:0x8CDA58C4 end:0x8CDA594C align:2
+
+sdk_libsg_sd_sd_pstm_set_vol_.c:
+	.lib        start:0x8CDA594C end:0x8CDA5AB4 align:2
+
+sdk_libsg_sd_sd_pstm_on_mem_stop_.c:
+	.lib        start:0x8CDA5AB4 end:0x8CDA5B2C align:2
+
+sdk_libcri_adxs_adx_dcd3.c:
+	.lib        start:0x8CDA5B2C end:0x8CDA5E40 align:2
+
+sdk_libmodem_atcom_ex.c:
+	.lib        start:0x8CDA5E40 end:0x8CDA6110 align:2
+
+sdk_libmodem_ee_drver.c:
+	.lib        start:0x8CDA6110 end:0x8CDA68C4 align:2
+
+sdk_libmodem_lnk_time.c:
+	.lib        start:0x8CDA68C4 end:0x8CDA6C24 align:2
+
+sdk_libmodem_ec_estab.c:
+	.lib        start:0x8CDA6C24 end:0x8CDA7B8C align:2
+
+sdk_libmodem_data_mod.c:
+	.lib        start:0x8CDA7B8C end:0x8CDA7CA8 align:2
+
+sdk_libmodem_v42.c:
+	.lib        start:0x8CDA7CA8 end:0x8CDAAE38 align:2
+
+sdk_libmodem_v42bis.c:
+	.lib        start:0x8CDAAEBC end:0x8CDAC3B0 align:2
+
+sdk_libmodem_line_est.c:
+	.lib        start:0x8CDAC3B0 end:0x8CDAD978 align:2
+
+sdk_libmodem_maintain.c:
+	.lib        start:0x8CDAD978 end:0x8CDAE344 align:2
+
+sdk_libmodem_v14.c:
+	.lib        start:0x8CDAE374 end:0x8CDAECFA align:2
+
+sdk_libmodem_dce_sync.c:
+	.lib        start:0x8CDAED6E end:0x8CDAF524 align:2
+
+sdk_libshinobi_syIntChkScif_.c:
+	.lib        start:0x8CDAF524 end:0x8CDAF7A4 align:2
+
+sdk_libsg_sd_sd_pstm_reset_prm_wrk_.c:
+	.lib        start:0x8CDAF7FC end:0x8CDAF8B0 align:2
+
+sdk_libmodem_user.c:
+	.lib        start:0x8CDAF8C2 end:0x8CDAFCEC align:2
+
+sdk_libmodem_data_tst.c:
+	.lib        start:0x8CDAFCEC end:0x8CDB03C0 align:2
+
+sdk_libmodem_dialing.c:
+	.lib        start:0x8CDB03C0 end:0x8CDB1210 align:2
+
+sdk_libmodem_line_mon.c:
+	.lib        start:0x8CDB1210 end:0x8CDB2278 align:2
+
+BCD.c:
+	.text       start:0x8CB110D2 end:0x8CB1117C align:2
+
+main.c:
+	.text       start:0x8CB11580 end:0x8CB11838 align:4
+
+GD3rd.c:
+	.text       start:0x8CB11F9E end:0x8CB1262C align:2
+	.rodata     start:0x8CCB5C58 end:0x8CCB62BC align:4
+	.bss        start:0x8CDDDD10 end:0x8CDDEDDE align:4
+
+Sound3rd.c:
+	.text       start:0x8CB13274 end:0x8CB13696 align:4
+
+SE.c:
+	.text       start:0x8CB13ACE end:0x8CB13F08 align:2
+
+init3rd.c:
+	.text       start:0x8CB13F08 end:0x8CB142BC align:4
+	.rodata     start:0x8CCB89FC end:0x8CCB8A30 align:4
+
+Entry.c:
+	.text       start:0x8CB19614 end:0x8CB19884 align:4
+
+Pause.c:
+	.text       start:0x8CB199B8 end:0x8CB19E3C align:4
+
+Game.c:
+	.text       start:0x8CB19E3C end:0x8CB1BF98 align:4
+
+menu.c:
+	.text       start:0x8CB1F350 end:0x8CB25722 align:4
+
+Reset.c:
+	.text       start:0x8CB260DC end:0x8CB261F4 align:4
+
+Saver.c:
+	.text       start:0x8CB261F4 end:0x8CB2637C align:4
+
+SLOWF.c:
+	.text       start:0x8CB2637C end:0x8CB26414 align:4
+	.rodata     start:0x8CCBA7CC end:0x8CCBA7EC align:4
+	.bss        start:0x8CE57E48 end:0x8CE57E4E align:4
+
+SYS_sub.c:
+	.text       start:0x8CB26414 end:0x8CB29240 align:4
+
+MMTMCNT.c:
+	.text       start:0x8CB2AA40 end:0x8CB2AB78 align:4
+
+Manage.c:
+	.text       start:0x8CB2AB78 end:0x8CB2E36C align:4
+	.rodata     start:0x8CCBC874 end:0x8CCBC9A8 align:4
+
+RANKING.c:
+	.text       start:0x8CB2E36C end:0x8CB2F858 align:4
+
+Win.c:
+	.text       start:0x8CB2FC2A end:0x8CB302D0 align:2
+
+Continue.c:
+	.text       start:0x8CB302D0 end:0x8CB3059C align:4
+
+sel_pl.c:
+	.text       start:0x8CB309A8 end:0x8CB334A8 align:4
+	.bss        start:0x8CE5928E end:0x8CE59298 align:2
+
+Next_CPU.c:
+	.text       start:0x8CB339B0 end:0x8CB356A0 align:4
+
+DEMO02.c:
+	.text       start:0x8CB36130 end:0x8CB366B8 align:4
+	.rodata     start:0x8CCBE174 end:0x8CCBE198 align:4
+
+sc_sub.c:
+	.text       start:0x8CB366B8 end:0x8CB3AC14 align:4
+	.bss        start:0x8CE59310 end:0x8CE595BA align:4
+
+OPENING.c:
+	.text       start:0x8CB3AC14 end:0x8CB3ECAC align:4
+	.bss        start:0x8CE598A8 end:0x8CE59C3C align:4
+
+count.c:
+	.text       start:0x8CB3F08C end:0x8CB3F570 align:4
+	.bss        start:0x8CE5AF2C end:0x8CE5AF3C align:4
+
+VITAL.c:
+	.text       start:0x8CB3F75C end:0x8CB3FA00 align:4
+
+stun.c:
+	.text       start:0x8CB3FA00 end:0x8CB3FE00 align:4
+
+spgauge.c:
+	.text       start:0x8CB4031E end:0x8CB41D04 align:2
+	.bss        start:0x8CE5AF60 end:0x8CE5AFE0 align:4
+
+appear.c:
+	.text       start:0x8CB41D04 end:0x8CB449F0 align:4
+	.bss        start:0x8CE5AFE0 end:0x8CE5AFE2 align:4
+
+CMD_MAIN.c:
+	.text       start:0x8CB449F0 end:0x8CB47B14 align:4
+
+TATE00.c:
+	.text       start:0x8CB48DF8 end:0x8CB48EC0 align:4
+	.data       start:0x8CD446F0 end:0x8CD44748 align:4
+
+ta_sub.c:
+	.text       start:0x8CB48EC0 end:0x8CB4977C align:4
+	.bss        start:0x8CE6BBF4 end:0x8CE6BC0A align:4
+
+bg_sub.c:
+	.text       start:0x8CB4977C end:0x8CB4B2A8 align:4
+
+bg.c:
+	.text       start:0x8CB4DB64 end:0x8CB4E448 align:4
+
+bg000.c:
+	.text       start:0x8CB4E56C end:0x8CB4E890 align:4
+
+bg010.c:
+	.text       start:0x8CB4E890 end:0x8CB4EA8C align:4
+
+bg040.c:
+	.text       start:0x8CB4EDCC end:0x8CB4EF14 align:4
+
+bg070.c:
+	.text       start:0x8CB4F354 end:0x8CB4F614 align:4
+
+bg090.c:
+	.text       start:0x8CB4F884 end:0x8CB4FCF0 align:4
+
+bg100.c:
+	.text       start:0x8CB4FCF0 end:0x8CB4FE5C align:4
+
+bg130.c:
+	.text       start:0x8CB500A0 end:0x8CB50270 align:4
+
+bonus_bg.c:
+	.text       start:0x8CB50D4C end:0x8CB50F5C align:4
+
+bns_bg2.c:
+	.text       start:0x8CB50F5C end:0x8CB51190 align:4
+
+n_input.c:
+	.text       start:0x8CB51190 end:0x8CB51C50 align:4
+
+EFFECT.c:
+	.text       start:0x8CB51C50 end:0x8CB525C4 align:4
+
+EFF01.c:
+	.text       start:0x8CB525E0 end:0x8CB52A8C align:4
+
+EFF02.c:
+	.text       start:0x8CB52A8C end:0x8CB53094 align:4
+
+EFF04.c:
+	.text       start:0x8CB53438 end:0x8CB535D4 align:4
+
+EFF07.c:
+	.text       start:0x8CB5391C end:0x8CB53A94 align:4
+
+EFF09.c:
+	.text       start:0x8CB53BFC end:0x8CB563A0 align:4
+
+EFF10.c:
+	.text       start:0x8CB563A0 end:0x8CB56560 align:4
+
+EFF11.c:
+	.text       start:0x8CB56560 end:0x8CB56ADA align:4
+
+eff12.c:
+	.text       start:0x8CB56BE8 end:0x8CB56DBC align:4
+
+EFF13.c:
+	.text       start:0x8CB56DBC end:0x8CB594F4 align:4
+
+EFF15.c:
+	.text       start:0x8CB59660 end:0x8CB598D0 align:4
+
+EFF17.c:
+	.text       start:0x8CB59BBC end:0x8CB59C50 align:4
+
+EFF18.c:
+	.text       start:0x8CB59D94 end:0x8CB59F58 align:4
+
+EFF19.c:
+	.text       start:0x8CB59F58 end:0x8CB5A264 align:4
+
+eff20.c:
+	.text       start:0x8CB5A264 end:0x8CB5A440 align:4
+
+EFF21.c:
+	.text       start:0x8CB5A440 end:0x8CB5A688 align:4
+
+EFF22.c:
+	.text       start:0x8CB5A688 end:0x8CB5A89C align:4
+
+EFF23.c:
+	.text       start:0x8CB5A89C end:0x8CB5ACAC align:4
+
+EFF25.c:
+	.text       start:0x8CB5B5C4 end:0x8CB5B710 align:4
+
+EFF26.c:
+	.text       start:0x8CB5B710 end:0x8CB5BF2C align:4
+
+EFF27.c:
+	.text       start:0x8CB5BF2C end:0x8CB5C674 align:4
+
+EFF29.c:
+	.text       start:0x8CB5C848 end:0x8CB5CA08 align:4
+
+EFF33.c:
+	.text       start:0x8CB5D348 end:0x8CB5D5D8 align:4
+
+EFF34.c:
+	.text       start:0x8CB5D5D8 end:0x8CB5D90C align:4
+
+eff35.c:
+	.text       start:0x8CB5D90C end:0x8CB5E224 align:4
+
+eff36.c:
+	.text       start:0x8CB5E7F8 end:0x8CB5E8E8 align:4
+
+EFF37.c:
+	.text       start:0x8CB5E8E8 end:0x8CB5EAF8 align:4
+
+EFF38.c:
+	.text       start:0x8CB5EAF8 end:0x8CB5F864 align:4
+
+Eff39.c:
+	.text       start:0x8CB5F864 end:0x8CB5FFA4 align:4
+
+EFF40.c:
+	.text       start:0x8CB60000 end:0x8CB602A4 align:4
+
+EFF41.c:
+	.text       start:0x8CB602A4 end:0x8CB606D0 align:4
+	.rodata     start:0x8CCCF5E8 end:0x8CCCF8A4 align:4
+
+EFF42.c:
+	.text       start:0x8CB606D0 end:0x8CB60CEC align:4
+
+Eff43.c:
+	.text       start:0x8CB60CEC end:0x8CB60E5C align:4
+
+EFF44.c:
+	.text       start:0x8CB60E5C end:0x8CB61064 align:4
+
+EFF45.c:
+	.text       start:0x8CB61064 end:0x8CB61678 align:4
+
+EFF46.c:
+	.text       start:0x8CB616DC end:0x8CB619A4 align:4
+
+EFF47.c:
+	.text       start:0x8CB619A4 end:0x8CB61BA8 align:4
+
+EFF48.c:
+	.text       start:0x8CB61BA8 end:0x8CB61EF8 align:4
+
+EFF49.c:
+	.text       start:0x8CB61EF8 end:0x8CB6212C align:4
+
+Eff51.c:
+	.text       start:0x8CB62508 end:0x8CB62764 align:4
+
+Eff52.c:
+	.text       start:0x8CB62764 end:0x8CB62C84 align:4
+
+EFF53.c:
+	.text       start:0x8CB62C84 end:0x8CB62DD0 align:4
+
+EFF54.c:
+	.text       start:0x8CB62DD0 end:0x8CB62F0C align:4
+
+EFF55.c:
+	.text       start:0x8CB62F0C end:0x8CB63120 align:4
+
+EFF56.c:
+	.text       start:0x8CB63120 end:0x8CB632C8 align:4
+
+EFF57.c:
+	.text       start:0x8CB632C8 end:0x8CB637B0 align:4
+
+Eff59.c:
+	.text       start:0x8CB642B0 end:0x8CB6455C align:4
+
+EFF61.c:
+	.text       start:0x8CB649F4 end:0x8CB64C24 align:4
+
+EFF62.c:
+	.text       start:0x8CB64C24 end:0x8CB64D48 align:4
+
+EFF64.c:
+	.text       start:0x8CB650FC end:0x8CB654C4 align:4
+
+EFF66.c:
+	.text       start:0x8CB656FC end:0x8CB65DA4 align:4
+
+EFF68.c:
+	.text       start:0x8CB66814 end:0x8CB66BDC align:4
+
+EFF69.c:
+	.text       start:0x8CB66BDC end:0x8CB66FC4 align:4
+
+EFF70.c:
+	.text       start:0x8CB66FC4 end:0x8CB67284 align:4
+
+EFF71.c:
+	.text       start:0x8CB67284 end:0x8CB673C4 align:4
+
+EFF72.c:
+	.text       start:0x8CB673C4 end:0x8CB67594 align:4
+
+EFF74.c:
+	.text       start:0x8CB6789C end:0x8CB67A90 align:4
+
+EFF75.c:
+	.text       start:0x8CB67B54 end:0x8CB67D88 align:4
+
+Eff76.c:
+	.text       start:0x8CB67D88 end:0x8CB68D9E align:4
+
+EFF77.c:
+	.text       start:0x8CB68DD0 end:0x8CB69144 align:4
+
+EFF78.c:
+	.text       start:0x8CB69144 end:0x8CB695E4 align:4
+
+Eff79.c:
+	.text       start:0x8CB695E4 end:0x8CB6A9AC align:4
+
+Eff80.c:
+	.text       start:0x8CB6A9AC end:0x8CB6AB88 align:4
+
+Eff81.c:
+	.text       start:0x8CB6AB88 end:0x8CB6ADE0 align:4
+
+EFF85.c:
+	.text       start:0x8CB6B568 end:0x8CB6BB34 align:4
+
+EFF86.c:
+	.text       start:0x8CB6BB34 end:0x8CB6BD08 align:4
+
+EFF90.c:
+	.text       start:0x8CB6D28C end:0x8CB6D366 align:4
+
+Eff93.c:
+	.text       start:0x8CB6DC30 end:0x8CB6E11C align:4
+
+eff94.c:
+	.text       start:0x8CB6E11C end:0x8CB6E7A0 align:4
+
+EFF98.c:
+	.text       start:0x8CB6EF80 end:0x8CB6F378 align:4
+
+Eff99.c:
+	.text       start:0x8CB6F378 end:0x8CB6F62C align:4
+
+EFFA3.c:
+	.text       start:0x8CB6FB8C end:0x8CB6FD88 align:4
+
+EFFA5.c:
+	.text       start:0x8CB6FD88 end:0x8CB6FEE8 align:4
+
+EFFA6.c:
+	.text       start:0x8CB6FEE8 end:0x8CB703B8 align:4
+
+EFFA7.c:
+	.text       start:0x8CB703B8 end:0x8CB70864 align:4
+
+EffA9.c:
+	.text       start:0x8CB70B54 end:0x8CB70E60 align:4
+
+EFFB0.c:
+	.text       start:0x8CB70E60 end:0x8CB71074 align:4
+
+effb2.c:
+	.text       start:0x8CB714A4 end:0x8CB71898 align:4
+
+effb3.c:
+	.text       start:0x8CB71BEC end:0x8CB71CD8 align:4
+
+EFFB4.c:
+	.text       start:0x8CB71CD8 end:0x8CB71EA0 align:4
+
+EFFB5.c:
+	.text       start:0x8CB71EA0 end:0x8CB722B0 align:4
+
+EFFB7.c:
+	.text       start:0x8CB72374 end:0x8CB72508 align:4
+
+EFFB8.c:
+	.text       start:0x8CB72508 end:0x8CB728B4 align:4
+
+EFFC0.c:
+	.text       start:0x8CB72AA4 end:0x8CB72CFC align:4
+
+EFFC2.c:
+	.text       start:0x8CB73680 end:0x8CB741D0 align:4
+
+EFFC3.c:
+	.text       start:0x8CB7436E end:0x8CB74650 align:2
+	.rodata     start:0x8CCD5F74 end:0x8CCD6F40 align:4
+
+EFFC4.c:
+	.text       start:0x8CB74650 end:0x8CB74914 align:4
+
+EFFC6.c:
+	.text       start:0x8CB74D28 end:0x8CB74F24 align:4
+
+EFFC8.c:
+	.text       start:0x8CB75144 end:0x8CB753C4 align:4
+
+EFFC9.c:
+	.text       start:0x8CB753C4 end:0x8CB75858 align:4
+
+EFFD0.c:
+	.text       start:0x8CB75858 end:0x8CB75B68 align:4
+
+EFFD1.c:
+	.text       start:0x8CB75B68 end:0x8CB75EDA align:4
+
+EFFD4.c:
+	.text       start:0x8CB766D4 end:0x8CB76AB8 align:4
+
+EFFD5.c:
+	.text       start:0x8CB76AB8 end:0x8CB77040 align:4
+
+EFFD6.c:
+	.text       start:0x8CB77040 end:0x8CB77370 align:4
+
+EFFD7.c:
+	.text       start:0x8CB77370 end:0x8CB77BB0 align:4
+
+EffD8.c:
+	.text       start:0x8CB77BB0 end:0x8CB77F54 align:4
+
+EFFD9.c:
+	.text       start:0x8CB77F54 end:0x8CB781F8 align:4
+
+EffE0.c:
+	.text       start:0x8CB781F8 end:0x8CB78594 align:4
+
+EFFE1.c:
+	.text       start:0x8CB78594 end:0x8CB786BC align:4
+
+EFFE2.c:
+	.text       start:0x8CB788F6 end:0x8CB78C50 align:2
+
+EFFE5.c:
+	.text       start:0x8CB79348 end:0x8CB79A88 align:4
+
+effe6.c:
+	.text       start:0x8CB79A88 end:0x8CB7B738 align:4
+
+EFFE7.c:
+	.text       start:0x8CB7B738 end:0x8CB7BA10 align:4
+
+efff0.c:
+	.text       start:0x8CB7C05C end:0x8CB7C190 align:4
+
+EFFF2.c:
+	.text       start:0x8CB7C190 end:0x8CB7C400 align:4
+
+EFFF9.c:
+	.text       start:0x8CB7CBB8 end:0x8CB7CF10 align:4
+
+EffG0.c:
+	.text       start:0x8CB7CF10 end:0x8CB7D364 align:4
+
+EFFG3.c:
+	.text       start:0x8CB7D364 end:0x8CB7D538 align:4
+
+EFFG4.c:
+	.text       start:0x8CB7D538 end:0x8CB7D758 align:4
+	.rodata     start:0x8CCDAC0C end:0x8CCDADBC align:4
+
+EFFG6.c:
+	.text       start:0x8CB7D9DC end:0x8CB7DD10 align:4
+
+EFFG7.c:
+	.text       start:0x8CB7DD10 end:0x8CB7DE5C align:4
+
+EFFG9.c:
+	.text       start:0x8CB7E0D0 end:0x8CB7E2A0 align:4
+
+EFFH1.c:
+	.text       start:0x8CB7E458 end:0x8CB7E6A0 align:4
+
+EFFH2.c:
+	.text       start:0x8CB7E6A0 end:0x8CB7E854 align:4
+
+EFFH9.c:
+	.text       start:0x8CB7F0BC end:0x8CB7F2E4 align:4
+
+EFFI0.c:
+	.text       start:0x8CB7F2E4 end:0x8CB7F608 align:4
+
+EFFI3.c:
+	.text       start:0x8CB7F608 end:0x8CB7F7BC align:4
+
+EFFI4.c:
+	.text       start:0x8CB7F7BC end:0x8CB7FAB4 align:4
+
+effi6.c:
+	.text       start:0x8CB7FAB4 end:0x8CB7FC40 align:4
+
+EFFI7.c:
+	.text       start:0x8CB7FC40 end:0x8CB7FE64 align:4
+
+EFFI8.c:
+	.text       start:0x8CB7FE64 end:0x8CB806F0 align:4
+
+EFFI9.c:
+	.text       start:0x8CB806F0 end:0x8CB80958 align:4
+
+effJ6.c:
+	.text       start:0x8CB80EB0 end:0x8CB810A8 align:4
+
+EFFJ8.c:
+	.text       start:0x8CB8139C end:0x8CB81DBC align:4
+
+EFFJ9.c:
+	.text       start:0x8CB81DBC end:0x8CB81F94 align:4
+
+EFFK2.c:
+	.text       start:0x8CB81F94 end:0x8CB82A14 align:4
+
+EFFK3.c:
+	.text       start:0x8CB82A14 end:0x8CB82D54 align:4
+
+EFFK4.c:
+	.text       start:0x8CB82D54 end:0x8CB82EF0 align:4
+
+EFFK5.c:
+	.text       start:0x8CB82EF0 end:0x8CB83A70 align:4
+
+EffK6.c:
+	.text       start:0x8CB83A70 end:0x8CB84388 align:4
+
+EFFK7.c:
+	.text       start:0x8CB84388 end:0x8CB84740 align:4
+
+EFFK8.c:
+	.text       start:0x8CB84740 end:0x8CB84950 align:4
+
+EFFL1.c:
+	.text       start:0x8CB84EAE end:0x8CB85A04 align:2
+
+effL3.c:
+	.text       start:0x8CB85D20 end:0x8CB8632C align:4
+
+effL4.c:
+	.text       start:0x8CB8632C end:0x8CB864A8 align:4
+
+effL5.c:
+	.text       start:0x8CB864A8 end:0x8CB866DC align:4
+
+effl6.c:
+	.text       start:0x8CB866DC end:0x8CB86AE4 align:4
+
+effl8.c:
+	.text       start:0x8CB86F20 end:0x8CB87100 align:4
+
+effL9.c:
+	.text       start:0x8CB87100 end:0x8CB872F4 align:4
+
+effM0.c:
+	.text       start:0x8CB872F4 end:0x8CB87A7C align:4
+
+EFFM1.c:
+	.text       start:0x8CB87A7C end:0x8CB87D68 align:4
+
+EFFM2.c:
+	.text       start:0x8CB87D68 end:0x8CB88148 align:4
+
+EffM3.c:
+	.text       start:0x8CB88148 end:0x8CB883E0 align:4
+
+effM6.c:
+	.text       start:0x8CB887D4 end:0x8CB889A8 align:4
+
+effM8.c:
+	.text       start:0x8CB88D2C end:0x8CB8928C align:4
+
+end_main.c:
+	.text       start:0x8CB8928C end:0x8CB89B8C align:4
+
+end_0.c:
+	.text       start:0x8CB89B8C end:0x8CB8A6C0 align:4
+	.rodata     start:0x8CCE29D4 end:0x8CCE2AF4 align:4
+
+end_1.c:
+	.text       start:0x8CB8A6C0 end:0x8CB8AB58 align:4
+	.rodata     start:0x8CCE2AF4 end:0x8CCE2B28 align:4
+
+end_2.c:
+	.text       start:0x8CB8AB58 end:0x8CB8B1A0 align:4
+	.rodata     start:0x8CCE2B28 end:0x8CCE2B84 align:4
+
+end_3.c:
+	.text       start:0x8CB8B1A0 end:0x8CB8B744 align:4
+	.rodata     start:0x8CCE2B84 end:0x8CCE2BD8 align:4
+
+end_5.c:
+	.text       start:0x8CB8C028 end:0x8CB8CB10 align:4
+	.rodata     start:0x8CCE2BFC end:0x8CCE2D7C align:4
+
+end_6.c:
+	.text       start:0x8CB8CB10 end:0x8CB8D430 align:4
+
+end_7.c:
+	.text       start:0x8CB8D430 end:0x8CB8D6F4 align:4
+
+end_8.c:
+	.text       start:0x8CB8D6F4 end:0x8CB8D9F8 align:4
+	.rodata     start:0x8CCE2E60 end:0x8CCE2E88 align:4
+
+end_9.c:
+	.text       start:0x8CB8D9F8 end:0x8CB8DCE4 align:4
+
+end_10.c:
+	.text       start:0x8CB8DCE4 end:0x8CB8E4D4 align:4
+	.rodata     start:0x8CCE2EC4 end:0x8CCE2F48 align:4
+
+end_11.c:
+	.text       start:0x8CB8E4D4 end:0x8CB8EA20 align:4
+
+end_12.c:
+	.text       start:0x8CB8EA20 end:0x8CB8EFB4 align:4
+
+end_13.c:
+	.text       start:0x8CB8EFB4 end:0x8CB8F5C0 align:4
+
+end_14.c:
+	.text       start:0x8CB8F8F4 end:0x8CB90644 align:4
+	.rodata     start:0x8CCE30C0 end:0x8CCE3178 align:4
+
+end_16.c:
+	.text       start:0x8CB90644 end:0x8CB90C6C align:4
+
+end_18.c:
+	.text       start:0x8CB91114 end:0x8CB915D0 align:4
+	.rodata     start:0x8CCE3350 end:0x8CCE33C0 align:4
+
+end_19.c:
+	.text       start:0x8CB915D0 end:0x8CB918F4 align:4
+	.rodata     start:0x8CCE33C0 end:0x8CCE33FC align:4
+
+end_20.c:
+	.text       start:0x8CB918F4 end:0x8CB92048 align:4
+
+staff.c:
+	.text       start:0x8CB9211C end:0x8CB926C4 align:4
+
+CHARID.c:
+	.text       start:0x8CB926C4 end:0x8CB927F4 align:4
+	.rodata     start:0x8CCEF8D8 end:0x8CCEFA58 align:4
+
+CALDIR.c:
+	.text       start:0x8CB92D66 end:0x8CB93542 align:2
+
+aboutspr.c:
+	.text       start:0x8CB9390C end:0x8CB93E78 align:4
+
+MTRANS.c:
+	.text       start:0x8CB942FC end:0x8CB95F60 align:4
+
+CHARSET.c:
+	.text       start:0x8CB97F44 end:0x8CB9ADD8 align:4
+
+PulPul.c:
+	.text       start:0x8CB9BF9E end:0x8CB9C26E align:2
+
+Grade.c:
+	.text       start:0x8CB9C300 end:0x8CB9E4FC align:4
+	.rodata     start:0x8CCF6390 end:0x8CCF6958 align:4
+	.bss        start:0x8CEB1DEC end:0x8CEB250C align:4
+
+SysDir.c:
+	.text       start:0x8CB9E4FC end:0x8CB9EAD8 align:4
+
+PLCNT.c:
+	.text       start:0x8CB9EF84 end:0x8CBA0870 align:4
+	.rodata     start:0x8CCF6A54 end:0x8CCF7820 align:4
+
+PLCNT2.c:
+	.text       start:0x8CBA0870 end:0x8CBA0E04 align:4
+
+PLCNT3.c:
+	.text       start:0x8CBA10E0 end:0x8CBA1378 align:4
+
+PLMAIN.c:
+	.text       start:0x8CBA1378 end:0x8CBA25C0 align:4
+
+PLMAIN2.c:
+	.text       start:0x8CBA25C0 end:0x8CBA2AE0 align:4
+
+PLPNM.c:
+	.text       start:0x8CBA2AE0 end:0x8CBA4184 align:4
+
+PLPDM.c:
+	.text       start:0x8CBA4184 end:0x8CBA6820 align:4
+
+PLPCA.c:
+	.text       start:0x8CBA6820 end:0x8CBA71C8 align:4
+
+PLPCU.c:
+	.text       start:0x8CBA71C8 end:0x8CBA7888 align:4
+
+PLPAT.c:
+	.text       start:0x8CBA7888 end:0x8CBA85B0 align:4
+
+PLPATUNI.c:
+	.text       start:0x8CBA85B0 end:0x8CBA9844 align:4
+
+PLPAT00.c:
+	.text       start:0x8CBA9844 end:0x8CBA9E88 align:4
+
+PLPAT01.c:
+	.text       start:0x8CBA9E88 end:0x8CBAA0A4 align:4
+
+PLPAT02.c:
+	.text       start:0x8CBAA0A4 end:0x8CBAA24C align:4
+
+PLPAT03.c:
+	.text       start:0x8CBAA24C end:0x8CBAA34C align:4
+
+PLPAT04.c:
+	.text       start:0x8CBAA34C end:0x8CBAA41C align:4
+
+PLPAT07.c:
+	.text       start:0x8CBAAB58 end:0x8CBAAFB8 align:4
+
+PLPAT08.c:
+	.text       start:0x8CBAAFB8 end:0x8CBAB19C align:4
+
+PLPAT09.c:
+	.text       start:0x8CBAB19C end:0x8CBAB9D0 align:4
+
+plpat10.c:
+	.text       start:0x8CBAB9D0 end:0x8CBABD60 align:4
+
+plpat14.c:
+	.text       start:0x8CBAC3C0 end:0x8CBAC9A4 align:4
+
+plpat16.c:
+	.text       start:0x8CBAC9A4 end:0x8CBACAC8 align:4
+
+PLPAT12.c:
+	.text       start:0x8CBACAC8 end:0x8CBACADC align:4
+
+plpat17.c:
+	.text       start:0x8CBACADC end:0x8CBAD040 align:4
+
+plpat18.c:
+	.text       start:0x8CBAD040 end:0x8CBAD2AC align:4
+
+plpat19.c:
+	.text       start:0x8CBAD2AC end:0x8CBADCD4 align:4
+
+plpat20.c:
+	.text       start:0x8CBADCD4 end:0x8CBAE1A4 align:4
+
+PLS00.c:
+	.text       start:0x8CBAE1A4 end:0x8CBAFA60 align:4
+
+PLS01.c:
+	.text       start:0x8CBAFD6C end:0x8CBB09A0 align:4
+
+PLS02.c:
+	.text       start:0x8CBB09A0 end:0x8CBB1FA0 align:4
+
+PLS03.c:
+	.text       start:0x8CBB1FA0 end:0x8CBB4794 align:4
+
+BBBSCOM.c:
+	.text       start:0x8CBB4794 end:0x8CBB4C28 align:4
+
+win_pl.c:
+	.text       start:0x8CBB6D34 end:0x8CBB75F8 align:4
+
+Com_Pl.c:
+	.text       start:0x8CBB7C18 end:0x8CBBA4F4 align:4
+	.rodata     start:0x8CCFB60C end:0x8CCFB856 align:4
+
+Com_Sub.c:
+	.text       start:0x8CBBA4F4 end:0x8CBC3A74 align:4
+	.rodata     start:0x8CCFB858 end:0x8CCFB9EC align:4
+	.data       start:0x8CD463A0 end:0x8CD46408 align:4
+	.bss        start:0x8CEB4280 end:0x8CEB4282 align:4
+
+Ck_Pass.c:
+	.text       start:0x8CBC3A74 end:0x8CBC7DF4 align:4
+	.bss        start:0x8CEB4284 end:0x8CEB4285 align:4
+
+pass00.c:
+	.text       start:0x8CBC7DF4 end:0x8CBCADDC align:4
+
+PASS01.c:
+	.text       start:0x8CBCADDC end:0x8CBCE318 align:4
+
+PASS02.c:
+	.text       start:0x8CBCE318 end:0x8CBD0D5C align:4
+
+PASS03.c:
+	.text       start:0x8CBD0D5C end:0x8CBD38B0 align:4
+
+PASS04.c:
+	.text       start:0x8CBD38B0 end:0x8CBD61C4 align:4
+
+PASS05.c:
+	.text       start:0x8CBD61C4 end:0x8CBD7D34 align:4
+
+PASS06.c:
+	.text       start:0x8CBD7D34 end:0x8CBDADA0 align:4
+
+PASS07.c:
+	.text       start:0x8CBDADA0 end:0x8CBDF7D0 align:4
+
+PASS08.c:
+	.text       start:0x8CBDF7E6 end:0x8CBE4208 align:2
+
+PASS09.c:
+	.text       start:0x8CBE4208 end:0x8CBE6BD8 align:4
+
+pass10.c:
+	.text       start:0x8CBE6BD8 end:0x8CBE9A94 align:4
+
+PASS11.c:
+	.text       start:0x8CBE9A94 end:0x8CBEF288 align:4
+
+PASS12.c:
+	.text       start:0x8CBEF288 end:0x8CBF41D0 align:4
+
+pass13.c:
+	.text       start:0x8CBF41D0 end:0x8CBF745C align:4
+
+pass14.c:
+	.text       start:0x8CBF745C end:0x8CBFDEC0 align:4
+
+pass15.c:
+	.text       start:0x8CBFDEC0 end:0x8CC010F8 align:4
+
+pass16.c:
+	.text       start:0x8CC010F8 end:0x8CC046C4 align:4
+
+pass17.c:
+	.text       start:0x8CC046C4 end:0x8CC07FBC align:4
+
+pass18.c:
+	.text       start:0x8CC07FBC end:0x8CC0BDEC align:4
+
+pass19.c:
+	.text       start:0x8CC0BDEC end:0x8CC0F2A0 align:4
+
+ACTIVE00.c:
+	.text       start:0x8CC0F2A0 end:0x8CC10254 align:4
+
+active01.c:
+	.text       start:0x8CC102D8 end:0x8CC11378 align:4
+
+active02.c:
+	.text       start:0x8CC11378 end:0x8CC126E0 align:4
+
+active03.c:
+	.text       start:0x8CC126E0 end:0x8CC13A88 align:4
+
+active04.c:
+	.text       start:0x8CC13A88 end:0x8CC14B8C align:4
+
+active05.c:
+	.text       start:0x8CC14B8C end:0x8CC15AF8 align:4
+
+active06.c:
+	.text       start:0x8CC15AF8 end:0x8CC169FC align:4
+
+active07.c:
+	.text       start:0x8CC169FC end:0x8CC181B8 align:4
+
+active08.c:
+	.text       start:0x8CC181B8 end:0x8CC195E0 align:4
+
+active09.c:
+	.text       start:0x8CC195E0 end:0x8CC1B3FC align:4
+
+active10.c:
+	.text       start:0x8CC1B3FC end:0x8CC1C83C align:4
+
+active11.c:
+	.text       start:0x8CC1C83C end:0x8CC1E05C align:4
+
+active12.c:
+	.text       start:0x8CC1E05C end:0x8CC1F748 align:4
+
+active13.c:
+	.text       start:0x8CC1F748 end:0x8CC20B44 align:4
+
+active14.c:
+	.text       start:0x8CC20B44 end:0x8CC246A4 align:4
+
+active15.c:
+	.text       start:0x8CC246A4 end:0x8CC25704 align:4
+
+active16.c:
+	.text       start:0x8CC25704 end:0x8CC26804 align:4
+
+active17.c:
+	.text       start:0x8CC26804 end:0x8CC27EEC align:4
+
+active18.c:
+	.text       start:0x8CC27EEC end:0x8CC29A20 align:4
+
+active19.c:
+	.text       start:0x8CC29A20 end:0x8CC2AD0E align:4
+
+SHELL00.c:
+	.text       start:0x8CC2AF64 end:0x8CC2B2E8 align:4
+
+SHELL01.c:
+	.text       start:0x8CC2B2E8 end:0x8CC2B698 align:4
+
+SHELL11.c:
+	.text       start:0x8CC2C738 end:0x8CC2CBF0 align:4
+
+SHELL13.c:
+	.text       start:0x8CC2D000 end:0x8CC2D40C align:4
+
+cmb_win.c:
+	.text       start:0x8CC2D874 end:0x8CC2EE10 align:4
+
+HITCHECK.c:
+	.text       start:0x8CC2EE10 end:0x8CC3169C align:4
+	.rodata     start:0x8CD36258 end:0x8CD36917 align:4
+	.bss        start:0x8CEB4418 end:0x8CEB4736 align:4
+
+HITEFPL.c:
+	.text       start:0x8CC31874 end:0x8CC31B18 align:4
+
+sdk_libnt_utl_nt_inf.c:
+	.text       start:0x8CC4E2BC end:0x8CC4E9D8 align:2
+
+sdk_libmdmapi_mdmAPI_.c:
+	.text       start:0x8CC4EBC8 end:0x8CC4F45C align:2
+
+sdk_libtcp_tcp_disp.c:
+	.text       start:0x8CC4F45C end:0x8CC4FCC4 align:2
+
+sdk_libppp_pppapi.c:
+	.text       start:0x8CC4FE1E end:0x8CC50528 align:2
+
+sdk_libppp_tcppapi.c:
+	.text       start:0x8CC505E8 end:0x8CC50806 align:2
+
+sdk_libdns_dns.c:
+	.text       start:0x8CC50C60 end:0x8CC50E80 align:2
+
+sdk_libsocket_sock_lib.c:
+	.text       start:0x8CC50FE0 end:0x8CC5127E align:2
+
+sdk_libsh4nlfzn___divls.c:
+	.text       start:0x8CC524E0 end:0x8CC52594 align:2
+
+sdk_libsh4nlfzn___divlu.c:
+	.text       start:0x8CC52594 end:0x8CC5263C align:2
+
+sdk_libsh4nlfzn___divws.c:
+	.text       start:0x8CC5263C end:0x8CC52754 align:2
+
+sdk_libsh4nlfzn___modlu.c:
+	.text       start:0x8CC52754 end:0x8CC5280C align:2
+
+sdk_libsh4nlfzn___modws.c:
+	.text       start:0x8CC5280C end:0x8CC52874 align:2
+
+sdk_libsh4nlfzn___q_fmvn.c:
+	.text       start:0x8CC52880 end:0x8CC52918 align:2
+
+sdk_libsh4nlfzn___q_mvn.c:
+	.text       start:0x8CC52918 end:0x8CC529D8 align:2
+
+sdk_libsh4nlfzn_memcpy.c:
+	.text       start:0x8CC52A90 end:0x8CC52B50 align:2
+
+sdk_libsh4nlfzn_strncmp.c:
+	.text       start:0x8CC52C54 end:0x8CC52C94 align:2
+
+sdk_libsh4nlfzn_strstr.c:
+	.text       start:0x8CC52CC4 end:0x8CC52D40 align:2
+
+sdk_libdmcast_cmcontex.c:
+	.text       start:0x8CC52D40 end:0x8CC52D90 align:2
+
+sdk_libmdmapi_mdmDDAL_.c:
+	.text       start:0x8CC52D94 end:0x8CC52F0C align:2
+
+sdk_libtcp_api.c:
+	.text       start:0x8CC52F5C end:0x8CC53D60 align:2
+
+sdk_libtcp_os.c:
+	.text       start:0x8CC53DCC end:0x8CC543AC align:2
+
+sdk_libtcp_arp.c:
+	.text       start:0x8CC544DC end:0x8CC5493A align:2
+
+sdk_libtcp_dl.c:
+	.text       start:0x8CC54C50 end:0x8CC55048 align:2
+
+sdk_libtcp_ip.c:
+	.text       start:0x8CC55048 end:0x8CC562A8 align:2
+
+sdk_libtcp_mib.c:
+	.text       start:0x8CC562A8 end:0x8CC56338 align:2
+
+sdk_libtcp_tcp.c:
+	.text       start:0x8CC56338 end:0x8CC57400 align:2
+
+sdk_libppp_main0.c:
+	.text       start:0x8CC57400 end:0x8CC5749C align:2
+
+sdk_libppp_timer.c:
+	.text       start:0x8CC5749C end:0x8CC57670 align:2
+
+sdk_libppp_pk_drv.c:
+	.text       start:0x8CC57670 end:0x8CC58088 align:2
+
+sdk_libppp_emb_misc.c:
+	.text       start:0x8CC58088 end:0x8CC581C4 align:2
+
+sdk_libppp_pc.c:
+	.text       start:0x8CC581D8 end:0x8CC582C0 align:2
+
+sdk_libppp_ppcomdev.c:
+	.text       start:0x8CC582C0 end:0x8CC585BE align:2
+
+sdk_libppp_ppp.c:
+	.text       start:0x8CC585BE end:0x8CC592E8 align:2
+
+sdk_libppp_pppcon.c:
+	.text       start:0x8CC592E8 end:0x8CC59F14 align:2
+
+sdk_libppp_tcp_call.c:
+	.text       start:0x8CC59F14 end:0x8CC5A052 align:2
+
+sdk_libsocket_api_lib.c:
+	.text       start:0x8CC5A164 end:0x8CC5AD20 align:2
+
+sdk_libsh4nlfzn___s_scpy.c:
+	.text       start:0x8CC5B100 end:0x8CC5B150 align:2
+
+sdk_libsh4nlfzn___strcmp.c:
+	.text       start:0x8CC5B150 end:0x8CC5B1F8 align:2
+
+sdk_libsh4nlfzn__fmtin.c:
+	.text       start:0x8CC5B1F8 end:0x8CC5C078 align:2
+
+sdk_libsh4nlfzn__fmtout.c:
+	.text       start:0x8CC5C078 end:0x8CC5CA44 align:2
+
+sdk_libsh4nlfzn__i_atn2s.c:
+	.text       start:0x8CC5CA44 end:0x8CC5CA9C align:2
+
+sdk_libtcp_pktdrv.c:
+	.text       start:0x8CC5CBFC end:0x8CC5CDD0 align:2
+
+sdk_libtcp_udpsub.c:
+	.text       start:0x8CC5CDD0 end:0x8CC5CE30 align:2
+
+sdk_libtcp_icmp.c:
+	.text       start:0x8CC5CE30 end:0x8CC5D3F4 align:2
+
+sdk_libtcp_init.c:
+	.text       start:0x8CC5D3F4 end:0x8CC5D4BC align:2
+
+sdk_libtcp_iproute.c:
+	.text       start:0x8CC5D4BC end:0x8CC5D9DE align:2
+
+sdk_libtcp_mempool.c:
+	.text       start:0x8CC5DB2C end:0x8CC5DE7C align:2
+
+sdk_libtcp_tcprecv.c:
+	.text       start:0x8CC5DE7C end:0x8CC5F24C align:2
+
+sdk_libtcp_tcpsock.c:
+	.text       start:0x8CC5F260 end:0x8CC5FF2C align:2
+
+sdk_libtcp_tcpwin.c:
+	.text       start:0x8CC5FF2C end:0x8CC61118 align:2
+
+sdk_libtcp_udp.c:
+	.text       start:0x8CC61118 end:0x8CC61860 align:2
+
+sdk_libppp_misc.c:
+	.text       start:0x8CC61860 end:0x8CC618C4 align:2
+
+sdk_libppp_pppchap.c:
+	.text       start:0x8CC61EB2 end:0x8CC62090 align:2
+
+sdk_libppp_pppcmd.c:
+	.text       start:0x8CC62090 end:0x8CC6214C align:2
+
+sdk_libppp_pppfsm.c:
+	.text       start:0x8CC62184 end:0x8CC62A80 align:2
+
+sdk_libppp_ppplcp.c:
+	.text       start:0x8CC63476 end:0x8CC63700 align:2
+
+sdk_libppp_ppppap.c:
+	.text       start:0x8CC63ADE end:0x8CC63C50 align:2
+
+sdk_libppp_pppipcp.c:
+	.text       start:0x8CC646EA end:0x8CC64860 align:2
+
+sdk_libppp_slhc.c:
+	.text       start:0x8CC649C4 end:0x8CC651F8 align:2
+
+sdk_libppp_mbuf.c:
+	.text       start:0x8CC651F8 end:0x8CC653A8 align:2
+
+sdk_libsh4nlfzn___q_scpy.c:
+	.text       start:0x8CC653AC end:0x8CC65410 align:2
+
+sdk_libsh4nlfzn__i_flors.c:
+	.text       start:0x8CC655F0 end:0x8CC65650 align:2
+
+sdk_libsh4nlfzn__stf.c:
+	.text       start:0x8CC65650 end:0x8CC656DC align:2
+
+sdk_libsh4nlfzn__xtostr.c:
+	.text       start:0x8CC656DC end:0x8CC65E44 align:2
+
+sdk_libsh4nlfzn_memmove.c:
+	.text       start:0x8CC65E94 end:0x8CC65ED8 align:2
+
+sdk_libppp_iphdr.c:
+	.text       start:0x8CC660C6 end:0x8CC663F4 align:2
+
+sdk_libppp_tcphdr.c:
+	.text       start:0x8CC663F4 end:0x8CC666E4 align:2
+
+sdk_libppp_md5c.c:
+	.text       start:0x8CC666E4 end:0x8CC673A8 align:2
+
+sdk_libsh4nlfzn__calcfpo.c:
+	.text       start:0x8CC67458 end:0x8CC67654 align:2
+
+sdk_libsh4nlfzn__calcint.c:
+	.text       start:0x8CC67654 end:0x8CC67700 align:2
+
+sdk_libsh4nlfzn__i_ldes.c:
+	.text       start:0x8CC67804 end:0x8CC678C4 align:2
+
+sdk_libsh4nlfzn__its.c:
+	.text       start:0x8CC679B4 end:0x8CC67AE4 align:2
+
+sdk_libsh4nlfzn__xti.c:
+	.text       start:0x8CC67AE4 end:0x8CC67DF8 align:2
+
+sdk_libsh4nlfzn__add.c:
+	.text       start:0x8CC67E90 end:0x8CC67ED8 align:2
+
+sdk_libsh4nlfzn__calcnpw.c:
+	.text       start:0x8CC67EF8 end:0x8CC67FF8 align:2
+
+sdk_libsh4nlfzn__div64.c:
+	.text       start:0x8CC67FF8 end:0x8CC6818C align:2
+
+sdk_libsh4nlfzn__log10.c:
+	.text       start:0x8CC6818C end:0x8CC68474 align:2
+
+sdk_libsh4nlfzn__lsft.c:
+	.text       start:0x8CC68474 end:0x8CC684BC align:2
+
+sdk_libsh4nlfzn__lsfts.c:
+	.text       start:0x8CC684BC end:0x8CC68508 align:2
+
+sdk_libsh4nlfzn__mult64.c:
+	.text       start:0x8CC68508 end:0x8CC68578 align:2
+
+sdk_libsh4nlfzn__packf.c:
+	.text       start:0x8CC68578 end:0x8CC685E4 align:2
+
+sdk_libsh4nlfzn__power.c:
+	.text       start:0x8CC68608 end:0x8CC6875C align:2
+
+sdk_libsh4nlfzn__rnd.c:
+	.text       start:0x8CC6875C end:0x8CC68848 align:2
+
+sdk_libsh4nlfzn__rsfts.c:
+	.text       start:0x8CC68848 end:0x8CC688A0 align:2
+
+sdk_libsh4nlfzn__setsbit.c:
+	.text       start:0x8CC688A0 end:0x8CC68924 align:2
+
+sdk_libsh4nlfzn__sub.c:
+	.text       start:0x8CC68924 end:0x8CC6899C align:2
+
+sdk_libsh4nlfzn__unpack.c:
+	.text       start:0x8CC689D0 end:0x8CC68AD8 align:2
+
+sdk_libsh4nlfzn_longjmp.c:
+	.text       start:0x8CC68AD8 end:0x8CC68B4C align:2
+
+sdk_libsh4nlfzn_setjmp.c:
+	.text       start:0x8CC68B4C end:0x8CC68BB4 align:2
+
+sdk_libsh4nlfzn__duchek.c:
+	.text       start:0x8CC68BB4 end:0x8CC68BF8 align:2
+
+sdk_libsh4nlfzn__mult.c:
+	.text       start:0x8CC68BF8 end:0x8CC68CC4 align:2
+
+sdk_libsh4nlfzn__pow10.c:
+	.text       start:0x8CC68CE0 end:0x8CC68D78 align:2
+
+sdk_libsh4nlfzn__rsft.c:
+	.text       start:0x8CC68D78 end:0x8CC68DC4 align:2

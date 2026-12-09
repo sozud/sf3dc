@@ -1,0 +1,18 @@
+# decomp-toolkit project for 1ST_READ.BIN (Street Fighter III 3rd Strike, Dreamcast, USA)
+object: ../files/1ST_READ.BIN
+hash: f2ee7ce2b687ad5c0816a5eac630bb299bdc5572
+symbols: config/symbols.txt
+splits: config/splits.txt
+detect_objects: false
+sh_base: 0x8C010000
+# SHC sections: P (.text), C (.rodata), D (.data), B (.bss, past the end of the file)
+sh_sections:
+- { name: .stub, start: 0x8C010000, end: 0x8C010030, kind: code }
+- { name: .blob, start: 0x8C010030, end: 0x8CB11000, kind: data }
+- { name: .text, start: 0x8CB11000, end: 0x8CC68F44, kind: code }
+- { name: .rodata, start: 0x8CC68F44, end: 0x8CD43A30, kind: rodata }
+# boundary provisional: last known C symbol 8CD368F7, first known D symbol 8CD43A30
+- { name: .data, start: 0x8CD43A30, end: 0x8CD51EA0, kind: data }
+# library code from the startup entry (the stub jumps to 8CD51EA0)
+- { name: .lib, start: 0x8CD51EA0, end: 0x8CDBA6A0, kind: code }
+- { name: .bss, start: 0x8CDBA6A0, end: 0x8CF80000, kind: bss }

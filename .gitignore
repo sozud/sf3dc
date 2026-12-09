@@ -1,0 +1,9 @@
+# game data and proprietary tools: never committed
+/files
+/disc
+/cc
+# generated
+/out/
+/tmp/
+/dtk/build/
+.DS_Store

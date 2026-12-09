@@ -1,0 +1,4 @@
+[submodule "ps2"]
+	path = ps2
+	url = https://github.com/sozud/sfiii-decomp.git
+	branch = dc-corpus
